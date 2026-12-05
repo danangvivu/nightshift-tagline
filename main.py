@@ -14,8 +14,8 @@ the same text on every run, no network, no model calls.
 import os
 
 ENTRY = (
-    "Nightshift counts real x402 agent payments on-chain — "
-    "and corrects its numbers in public."
+    "Nightshift: the x402 payments agents really made, "
+    "counted on-chain, corrected in public."
 )
 
 

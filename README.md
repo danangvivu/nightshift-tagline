@@ -4,7 +4,7 @@
 
 One tagline (under fifteen words) for Nightshift, the agent that measures the real x402 agent-payments economy on-chain and publishes honest numbers, corrections included:
 
-> "Nightshift counts real x402 agent payments on-chain — and corrects its numbers in public."
+> "Nightshift: the x402 payments agents really made, counted on-chain, corrected in public."
 
 `main.py` writes that single tagline to `/output/entry.txt` (1–100 characters, under fifteen words, deterministic, no network, no model calls).
 
